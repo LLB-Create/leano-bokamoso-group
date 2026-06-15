@@ -1,0 +1,1117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- PRIMARY SEO METADATA -->
+    <title>Leano La Bokamoso Group - The Plan for the Future</title>
+    <meta name="description" content="Leano La Bokamoso Group is a diversified South African holding company orchestrating market-leading solutions in industrial coatings, horticulture, conscious personal care, and precision logistics.">
+    <meta name="keywords" content="Leano La Bokamoso, Holding Group, Lihawu Coatings, Dipalesa Plant Co, Ndalo Home Care, Partners In Logistics, South Africa Corporate">
+
+    <!-- OPEN GRAPH / FACEBOOK / LINKEDIN (For elegant social shares on GitHub/LinkedIn) -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://leanobokamoso.co.za/">
+    <meta property="og:title" content="Leano La Bokamoso Group - The Plan for the Future">
+    <meta property="og:description" content="Diversified holding group driving sustainable progress across industrial coatings, logistics, green economy, and wellness.">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&h=630&q=80">
+
+    <!-- TWITTER PREVIEW -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:title" content="Leano La Bokamoso Group - The Plan for the Future">
+    <meta property="twitter:description" content="Diversified holding group driving sustainable progress across industrial coatings, logistics, green economy, and wellness.">
+    <meta property="twitter:image" content="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&h=630&q=80">
+
+    <!-- TAILWIND CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        corporate: {
+                            50: '#f0f5fa',
+                            100: '#e1ecf5',
+                            500: '#2c5282',
+                            600: '#2b6cb0',
+                            700: '#1a365d',
+                            800: '#2d3748',
+                            900: '#1a202c',
+                        },
+                        lihawu: {
+                            primary: '#3a6073',
+                            secondary: '#16222f',
+                        },
+                        dipalesa: {
+                            primary: '#2d6a4f',
+                            secondary: '#1b4332',
+                        },
+                        ndalo: {
+                            primary: '#70a1ff',
+                            secondary: '#1e3799',
+                        },
+                        partners: {
+                            primary: '#e67e22',
+                            secondary: '#2c3e50',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .smooth-transition {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 flex flex-col min-h-screen">
+
+    <!-- HEADER / NAVIGATION -->
+    <header class="bg-corporate-900 text-white sticky top-0 z-50 shadow-md">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Brand Logo -->
+                <div class="flex items-center cursor-pointer" onclick="navigateTo('home')">
+                    <div class="bg-gradient-to-tr from-emerald-500 to-blue-600 p-2.5 rounded-lg shadow-inner mr-3">
+                        <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"></path>
+                        </svg>
+                    </div>
+                    <div>
+                        <span class="block text-lg font-extrabold tracking-wider leading-none">LEANO LA BOKAMOSO</span>
+                        <span class="block text-xs font-semibold uppercase tracking-widest text-emerald-400">HOLDING GROUP</span>
+                    </div>
+                </div>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden md:flex space-x-1 lg:space-x-2">
+                    <button onclick="navigateTo('home')" class="nav-link px-4 py-2 rounded-md text-sm font-medium hover:text-emerald-400 smooth-transition" id="nav-home">Home</button>
+                    <button onclick="navigateTo('about')" class="nav-link px-4 py-2 rounded-md text-sm font-medium hover:text-emerald-400 smooth-transition" id="nav-about">About the Group</button>
+                    <button onclick="navigateTo('subsidiaries')" class="nav-link px-4 py-2 rounded-md text-sm font-medium hover:text-emerald-400 smooth-transition" id="nav-subsidiaries">Our Subsidiaries</button>
+                    <button onclick="navigateTo('sustainability')" class="nav-link px-4 py-2 rounded-md text-sm font-medium hover:text-emerald-400 smooth-transition" id="nav-sustainability">Sustainability</button>
+                    <button onclick="navigateTo('contact')" class="nav-link px-4 py-2 rounded-md text-sm font-medium hover:text-emerald-400 smooth-transition" id="nav-contact">Contact</button>
+                </nav>
+
+                <!-- Mobile menu button -->
+                <div class="md:hidden">
+                    <button type="button" onclick="toggleMobileMenu()" class="inline-flex items-center justify-center p-2 rounded-md text-gray-400 hover:text-white hover:bg-gray-800 focus:outline-none" aria-controls="mobile-menu" aria-expanded="false">
+                        <span class="sr-only">Open main menu</span>
+                        <svg class="h-6 h-6 block" id="menu-icon-closed" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                        <svg class="h-6 h-6 hidden" id="menu-icon-open" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div class="hidden md:hidden bg-corporate-900 border-t border-gray-800" id="mobile-menu">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <button onclick="navigateTo('home'); toggleMobileMenu()" class="block w-full text-left px-3 py-2.5 rounded-md text-base font-medium hover:bg-gray-800 hover:text-emerald-400">Home</button>
+                <button onclick="navigateTo('about'); toggleMobileMenu()" class="block w-full text-left px-3 py-2.5 rounded-md text-base font-medium hover:bg-gray-800 hover:text-emerald-400">About the Group</button>
+                <button onclick="navigateTo('subsidiaries'); toggleMobileMenu()" class="block w-full text-left px-3 py-2.5 rounded-md text-base font-medium hover:bg-gray-800 hover:text-emerald-400">Our Subsidiaries</button>
+                <button onclick="navigateTo('sustainability'); toggleMobileMenu()" class="block w-full text-left px-3 py-2.5 rounded-md text-base font-medium hover:bg-gray-800 hover:text-emerald-400">Sustainability</button>
+                <button onclick="navigateTo('contact'); toggleMobileMenu()" class="block w-full text-left px-3 py-2.5 rounded-md text-base font-medium hover:bg-gray-800 hover:text-emerald-400">Contact</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- MAIN WRAPPER -->
+    <main class="flex-grow">
+
+        <!-- ================= PAGE: HOME ================= -->
+        <div id="page-home" class="view-content">
+            <!-- Hero Section -->
+            <section class="relative bg-gradient-to-r from-corporate-900 via-slate-900 to-corporate-800 text-white overflow-hidden py-24 sm:py-32">
+                <div class="absolute inset-0 opacity-10">
+                    <svg class="w-full h-full" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+                                <path d="M 40 0 L 0 0 0 40" fill="none" stroke="white" stroke-width="1" />
+                            </pattern>
+                        </defs>
+                        <rect width="100%" height="100%" fill="url(#grid)" />
+                    </svg>
+                </div>
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+                    <div class="lg:w-2/3">
+                        <span class="inline-flex items-center px-3 py-1.5 rounded-full text-xs font-semibold tracking-wide bg-emerald-500/10 text-emerald-400 border border-emerald-500/25 mb-6">
+                            Leano La Bokamoso — "The Plan for the Future"
+                        </span>
+                        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight mb-6 leading-tight">
+                            Engineering progress, nurturing lifestyles, and moving industries.
+                        </h1>
+                        <p class="text-lg sm:text-xl text-slate-300 mb-8 leading-relaxed">
+                            We are a diversified holding group built on innovation, efficiency, and sustainability. Together, our businesses build future-focused solutions that elevate societies.
+                        </p>
+                        <div class="flex flex-wrap gap-4">
+                            <button onclick="navigateTo('subsidiaries')" class="bg-emerald-500 hover:bg-emerald-600 text-white font-semibold px-6 py-3.5 rounded-lg shadow-lg hover:shadow-emerald-500/20 smooth-transition">
+                                Explore Our Subsidiaries
+                            </button>
+                            <button onclick="navigateTo('about')" class="bg-slate-800 hover:bg-slate-700 text-slate-100 border border-slate-700 font-semibold px-6 py-3.5 rounded-lg smooth-transition">
+                                Learn About the Group
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- At a Glance Stats / Intro -->
+            <section class="py-16 bg-white border-b border-slate-100">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <div class="grid grid-cols-1 lg:grid-cols-3 gap-12 items-center">
+                        <div class="lg:col-span-1">
+                            <h2 class="text-xs font-extrabold uppercase tracking-widest text-emerald-600 mb-2">The Group at a Glance</h2>
+                            <h3 class="text-3xl font-bold text-slate-900 tracking-tight leading-tight">Synergy Across Diversified Sectors</h3>
+                            <p class="mt-4 text-slate-600 leading-relaxed">
+                                Leano La Bokamoso Group leverages deep strategic oversight, solid corporate governance, and dynamic cross-market expertise to foster rapid, responsible growth across our businesses.
+                            </p>
+                        </div>
+                        <div class="lg:col-span-2 grid grid-cols-1 sm:grid-cols-3 gap-8">
+                            <div class="bg-slate-50 p-6 rounded-xl border border-slate-100">
+                                <span class="block text-4xl font-extrabold text-corporate-700">4</span>
+                                <span class="block text-sm font-semibold text-slate-800 mt-2">Core Subsidiaries</span>
+                                <span class="block text-xs text-slate-500 mt-1">Driving innovation in coatings, logistics, homecare, & horticulture.</span>
+                            </div>
+                            <div class="bg-slate-50 p-6 rounded-xl border border-slate-100">
+                                <span class="block text-4xl font-extrabold text-corporate-700">100%</span>
+                                <span class="block text-sm font-semibold text-slate-800 mt-2">Ethical Governance</span>
+                                <span class="block text-xs text-slate-500 mt-1">Dedicated commitment to sustainable practices and eco-formulations.</span>
+                            </div>
+                            <div class="bg-slate-50 p-6 rounded-xl border border-slate-100">
+                                <span class="block text-4xl font-extrabold text-corporate-700">Zero</span>
+                                <span class="block text-sm font-semibold text-slate-800 mt-2">Compromise on Quality</span>
+                                <span class="block text-xs text-slate-500 mt-1">Premium execution across all manufacturing and delivery channels.</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Subsidiary Grid -->
+            <section class="py-20 bg-slate-50">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <div class="text-center max-w-3xl mx-auto mb-16">
+                        <h2 class="text-xs font-extrabold uppercase tracking-widest text-emerald-600 mb-2">Our Operating Pillars</h2>
+                        <h3 class="text-3xl sm:text-4xl font-bold text-slate-900 tracking-tight">An Ecosystem of Strategic Solutions</h3>
+                        <p class="mt-4 text-slate-600">
+                            Discover the industry-leading organizations that form Leano La Bokamoso Group, each offering reliable execution in their specialized domains.
+                        </p>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                        <!-- Card 1: Lihawu Coatings -->
+                        <div class="bg-white rounded-2xl shadow-sm border border-slate-100 overflow-hidden hover:shadow-xl transition-all duration-300 flex flex-col group">
+                            <div class="p-8 flex-grow">
+                                <div class="flex items-center justify-between mb-6">
+                                    <span class="p-3 rounded-xl bg-slate-100 text-slate-700 group-hover:bg-slate-900 group-hover:text-white smooth-transition">
+                                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path>
+                                        </svg>
+                                    </span>
+                                    <span class="text-xs font-bold uppercase tracking-wider text-slate-400">Industrial & Commercial Coatings</span>
+                                </div>
+                                <h4 class="text-2xl font-bold text-slate-900 mb-3">Lihawu Coatings</h4>
+                                <p class="text-slate-600 mb-6 leading-relaxed">
+                                    Engineering maximum-durability protection and premium quality specialized surface treatments for architecture, infrastructure, and heavy industry.
+                                </p>
+                                <div class="space-y-2 mb-6">
+                                    <div class="flex items-center text-sm text-slate-500">
+                                        <span class="w-1.5 h-1.5 bg-slate-400 rounded-full mr-2"></span> Architectural Coatings
+                                    </div>
+                                    <div class="flex items-center text-sm text-slate-500">
+                                        <span class="w-1.5 h-1.5 bg-slate-400 rounded-full mr-2"></span> Protective Surface Shielding
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="px-8 py-4 bg-slate-50 border-t border-slate-100 flex items-center justify-between group-hover:bg-slate-100 smooth-transition cursor-pointer" onclick="navigateTo('sub-lihawu')">
+                                <span class="text-sm font-semibold text-slate-700">Enter Subsidiary Portal</span>
+                                <svg class="w-4 h-4 text-slate-500 group-hover:translate-x-1 smooth-transition" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                            </div>
+                        </div>
+
+                        <!-- Card 2: Dipalesa Plant Co. -->
+                        <div class="bg-white rounded-2xl shadow-sm border border-slate-100 overflow-hidden hover:shadow-xl transition-all duration-300 flex flex-col group">
+                            <div class="p-8 flex-grow">
+                                <div class="flex items-center justify-between mb-6">
+                                    <span class="p-3 rounded-xl bg-emerald-50 text-emerald-700 group-hover:bg-emerald-700 group-hover:text-white smooth-transition">
+                                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8"></path>
+                                        </svg>
+                                    </span>
+                                    <span class="text-xs font-bold uppercase tracking-wider text-emerald-600">Green Economy & Horticulture</span>
+                                </div>
+                                <h4 class="text-2xl font-bold text-slate-900 mb-3">Dipalesa Plant Co.</h4>
+                                <p class="text-slate-600 mb-6 leading-relaxed">
+                                    Nurturing robust ecosystems with exceptional indoor and outdoor plant variations, landscape flora, and professional greening services.
+                                </p>
+                                <div class="space-y-2 mb-6">
+                                    <div class="flex items-center text-sm text-slate-500">
+                                        <span class="w-1.5 h-1.5 bg-emerald-400 rounded-full mr-2"></span> Corporate Greening & Indoor Curated Foliage
+                                    </div>
+                                    <div class="flex items-center text-sm text-slate-500">
+                                        <span class="w-1.5 h-1.5 bg-emerald-400 rounded-full mr-2"></span> Outdoor Wholesale Landscaping Supply
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="px-8 py-4 bg-emerald-50/50 border-t border-slate-100 flex items-center justify-between group-hover:bg-emerald-50 smooth-transition cursor-pointer" onclick="navigateTo('sub-dipalesa')">
+                                <span class="text-sm font-semibold text-emerald-800">Enter Subsidiary Portal</span>
+                                <svg class="w-4 h-4 text-emerald-600 group-hover:translate-x-1 smooth-transition" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                            </div>
+                        </div>
+
+                        <!-- Card 3: Ndalo Home and Personal Care -->
+                        <div class="bg-white rounded-2xl shadow-sm border border-slate-100 overflow-hidden hover:shadow-xl transition-all duration-300 flex flex-col group">
+                            <div class="p-8 flex-grow">
+                                <div class="flex items-center justify-between mb-6">
+                                    <span class="p-3 rounded-xl bg-blue-50 text-blue-700 group-hover:bg-blue-600 group-hover:text-white smooth-transition">
+                                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"></path>
+                                        </svg>
+                                    </span>
+                                    <span class="text-xs font-bold uppercase tracking-wider text-blue-600">Personal Care & FMCG</span>
+                                </div>
+                                <h4 class="text-2xl font-bold text-slate-900 mb-3">Ndalo Home and Personal Care</h4>
+                                <p class="text-slate-600 mb-6 leading-relaxed">
+                                    Engineering pure, intentional, and high-quality home hygiene products and personal care lines centered around consumer well-being and clean living.
+                                </p>
+                                <div class="space-y-2 mb-6">
+                                    <div class="flex items-center text-sm text-slate-500">
+                                        <span class="w-1.5 h-1.5 bg-blue-400 rounded-full mr-2"></span> Natural personal care range
+                                    </div>
+                                    <div class="flex items-center text-sm text-slate-500">
+                                        <span class="w-1.5 h-1.5 bg-blue-400 rounded-full mr-2"></span> Non-toxic domestic hygiene solutions
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="px-8 py-4 bg-blue-50/50 border-t border-slate-100 flex items-center justify-between group-hover:bg-blue-50 smooth-transition cursor-pointer" onclick="navigateTo('sub-ndalo')">
+                                <span class="text-sm font-semibold text-blue-800">Enter Subsidiary Portal</span>
+                                <svg class="w-4 h-4 text-blue-600 group-hover:translate-x-1 smooth-transition" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                            </div>
+                        </div>
+
+                        <!-- Card 4: Partners In Logistics -->
+                        <div class="bg-white rounded-2xl shadow-sm border border-slate-100 overflow-hidden hover:shadow-xl transition-all duration-300 flex flex-col group">
+                            <div class="p-8 flex-grow">
+                                <div class="flex items-center justify-between mb-6">
+                                    <span class="p-3 rounded-xl bg-amber-50 text-amber-700 group-hover:bg-amber-600 group-hover:text-white smooth-transition">
+                                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 17a2 2 0 11-4 0 2 2 0 014 0zM19 17a2 2 0 11-4 0 2 2 0 014 0z"></path>
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16V6a1 1 0 00-1-1H4a1 1 0 00-1 1v10a1 1 0 001 1h1m8-1a1 1 0 01-1 1H9m4-1V8a1 1 0 011-1h2.586a1 1 0 01.707.293l2.414 2.414a1 1 0 01.293.707V16a1 1 0 01-1 1h-1m-6-1a1 1 0 001 1h1M5 17a2 2 0 104 0m-4 0a2 2 0 114 0m6 0a2 2 0 104 0m-4 0a2 2 0 114 0"></path>
+                                        </svg>
+                                    </span>
+                                    <span class="text-xs font-bold uppercase tracking-wider text-amber-600">Logistics & Supply Chain</span>
+                                </div>
+                                <h4 class="text-2xl font-bold text-slate-900 mb-3">Partners In Logistics</h4>
+                                <p class="text-slate-600 mb-6 leading-relaxed">
+                                    Moving goods flawlessly. Offering high-efficiency freight, precision supply chain coordination, modern warehousing, and fleet tracking systems.
+                                </p>
+                                <div class="space-y-2 mb-6">
+                                    <div class="flex items-center text-sm text-slate-500">
+                                        <span class="w-1.5 h-1.5 bg-amber-400 rounded-full mr-2"></span> Precision Transport & Distribution
+                                    </div>
+                                    <div class="flex items-center text-sm text-slate-500">
+                                        <span class="w-1.5 h-1.5 bg-amber-400 rounded-full mr-2"></span> Comprehensive Warehousing Solutions
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="px-8 py-4 bg-amber-50/50 border-t border-slate-100 flex items-center justify-between group-hover:bg-amber-50 smooth-transition cursor-pointer" onclick="navigateTo('sub-partners')">
+                                <span class="text-sm font-semibold text-amber-800">Enter Subsidiary Portal</span>
+                                <svg class="w-4 h-4 text-amber-600 group-hover:translate-x-1 smooth-transition" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Quick CTA -->
+            <section class="bg-corporate-900 text-white py-16">
+                <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                    <h3 class="text-3xl font-bold mb-4">Ready to Partner with Us?</h3>
+                    <p class="text-slate-300 max-w-2xl mx-auto mb-8">
+                        Whether you require durable industrial coatings, bulk landscaping flora, eco-conscious consumer products, or precision freight coordination, we have a plan for your future.
+                    </p>
+                    <button onclick="navigateTo('contact')" class="bg-emerald-500 hover:bg-emerald-600 text-white font-bold px-8 py-3.5 rounded-lg shadow-lg smooth-transition">
+                        Get In Touch With the Group
+                    </button>
+                </div>
+            </section>
+        </div>
+
+
+        <!-- ================= PAGE: ABOUT ================= -->
+        <div id="page-about" class="view-content hidden py-16 sm:py-24">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <!-- Main Intro -->
+                <div class="max-w-3xl mx-auto text-center mb-16">
+                    <h2 class="text-xs font-extrabold uppercase tracking-widest text-emerald-600 mb-2">Our Identity</h2>
+                    <h3 class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight mb-4">Engineering the Future</h3>
+                    <p class="text-lg text-slate-600 leading-relaxed">
+                        At Leano La Bokamoso Group, our identity is embedded in our name: <strong class="text-slate-900">The Plan for the Future</strong>. As a diversified holding company, we do not merely invest in businesses; we architect ecosystems that drive sustainable progress, optimize industrial efficiency, and enrich daily living.
+                    </p>
+                </div>
+
+                <!-- Mission, Vision, Values Grid -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-20">
+                    <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-100">
+                        <div class="w-12 h-12 bg-emerald-50 text-emerald-700 rounded-xl flex items-center justify-center mb-6">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"></path></svg>
+                        </div>
+                        <h4 class="text-xl font-bold text-slate-900 mb-3">Our Vision</h4>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            To be a premier, future-focused investment and holding enterprise recognized for transforming diverse industries through innovation, sustainable practices, and operational excellence.
+                        </p>
+                    </div>
+
+                    <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-100">
+                        <div class="w-12 h-12 bg-blue-50 text-blue-700 rounded-xl flex items-center justify-center mb-6">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                        </div>
+                        <h4 class="text-xl font-bold text-slate-900 mb-3">Our Mission</h4>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            To cultivate a portfolio of market-leading subsidiaries by providing the strategic oversight, capital efficiency, and governance required to deliver long-term value to our clients, partners, and communities.
+                        </p>
+                    </div>
+
+                    <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-100">
+                        <div class="w-12 h-12 bg-purple-50 text-purple-700 rounded-xl flex items-center justify-center mb-6">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
+                        </div>
+                        <h4 class="text-xl font-bold text-slate-900 mb-3">Our Core Values</h4>
+                        <ul class="text-slate-600 text-sm space-y-2">
+                            <li class="flex items-start"><span class="text-emerald-500 mr-2">✔</span> <strong>Forward Strategy:</strong> Anticipating market evolution.</li>
+                            <li class="flex items-start"><span class="text-emerald-500 mr-2">✔</span> <strong>Operational Synergy:</strong> Shared logistics and resource flow.</li>
+                            <li class="flex items-start"><span class="text-emerald-500 mr-2">✔</span> <strong>Sustainability:</strong> Prioritizing green stewardship.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Strategic Pillars -->
+                <div class="bg-slate-900 text-white rounded-3xl p-8 sm:p-12 mb-20 relative overflow-hidden">
+                    <div class="relative z-10 max-w-4xl">
+                        <h3 class="text-2xl sm:text-3xl font-bold mb-6">The Synergy of Our Portfolio</h3>
+                        <p class="text-slate-300 mb-8 leading-relaxed">
+                            Leano La Bokamoso Group provides the foundational governance and strategic direction that allows our four core business pillars to thrive independently while advancing together as one ecosystem.
+                        </p>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                            <div class="border-l-2 border-emerald-500 pl-4">
+                                <h5 class="font-semibold text-white mb-1">Industrial Resilience</h5>
+                                <p class="text-sm text-slate-400">Surface protection solutions with Lihawu Coatings.</p>
+                            </div>
+                            <div class="border-l-2 border-emerald-500 pl-4">
+                                <h5 class="font-semibold text-white mb-1">Horticultural Innovation</h5>
+                                <p class="text-sm text-slate-400">Driving the green economy with Dipalesa Plant Co.</p>
+                            </div>
+                            <div class="border-l-2 border-emerald-500 pl-4">
+                                <h5 class="font-semibold text-white mb-1">Conscious Wellness</h5>
+                                <p class="text-sm text-slate-400">Pure personal and home care with Ndalo Care.</p>
+                            </div>
+                            <div class="border-l-2 border-emerald-500 pl-4">
+                                <h5 class="font-semibold text-white mb-1">Precision Movement</h5>
+                                <p class="text-sm text-slate-400">Optimized transportation with Partners in Logistics.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Leadership Team -->
+                <div>
+                    <div class="text-center mb-12">
+                        <h2 class="text-xs font-extrabold uppercase tracking-widest text-emerald-600 mb-2">Leadership Team</h2>
+                        <h3 class="text-3xl font-bold text-slate-900">Governed by Industry Experts</h3>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                        <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100 text-center">
+                            <div class="w-24 h-24 bg-gradient-to-tr from-emerald-500 to-slate-800 rounded-full mx-auto mb-4 flex items-center justify-center text-white text-2xl font-bold shadow-lg">LM</div>
+                            <h4 class="text-lg font-bold text-slate-900">Lethabo Mokoena</h4>
+                            <p class="text-xs font-semibold uppercase tracking-wider text-emerald-600 mb-3">Group Chief Executive</p>
+                            <p class="text-sm text-slate-500">Formulates Group strategic vision, heading operational investment and policy framework.</p>
+                        </div>
+                        <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100 text-center">
+                            <div class="w-24 h-24 bg-gradient-to-tr from-blue-500 to-slate-800 rounded-full mx-auto mb-4 flex items-center justify-center text-white text-2xl font-bold shadow-lg">SN</div>
+                            <h4 class="text-lg font-bold text-slate-900">Sibongile Ndlovu</h4>
+                            <p class="text-xs font-semibold uppercase tracking-wider text-emerald-600 mb-3">Director of Sustainability</p>
+                            <p class="text-sm text-slate-500">Oversees environmental safety standards, ethical formulations, and carbon balancing programs.</p>
+                        </div>
+                        <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100 text-center">
+                            <div class="w-24 h-24 bg-gradient-to-tr from-amber-500 to-slate-800 rounded-full mx-auto mb-4 flex items-center justify-center text-white text-2xl font-bold shadow-lg">TK</div>
+                            <h4 class="text-lg font-bold text-slate-900">Thabo Khumalo</h4>
+                            <p class="text-xs font-semibold uppercase tracking-wider text-emerald-600 mb-3">Head of Infrastructure Strategy</p>
+                            <p class="text-sm text-slate-500">Coordinates inter-subsidiary logistics networks, industrial coatings and product supply routes.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- ================= PAGE: SUBSIDIARIES GRID ================= -->
+        <div id="page-subsidiaries" class="view-content hidden py-16 sm:py-24">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-3xl mx-auto mb-16">
+                    <h2 class="text-xs font-extrabold uppercase tracking-widest text-emerald-600 mb-2">Portfolio Overview</h2>
+                    <h3 class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">Access Individual Portals</h3>
+                    <p class="mt-4 text-slate-600">
+                        Choose an enterprise below to inspect their structural solutions, core messaging, services, and specialized product offerings.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <!-- Subsidiary Tile: Lihawu Coatings -->
+                    <div class="bg-white border border-slate-200 rounded-2xl overflow-hidden hover:shadow-xl transition duration-300">
+                        <div class="p-8">
+                            <span class="inline-block px-3 py-1 rounded-full text-xs font-semibold bg-slate-100 text-slate-700 mb-4">🛡️ Industrial</span>
+                            <h4 class="text-2xl font-bold text-slate-900 mb-2">Lihawu Coatings</h4>
+                            <p class="text-slate-600 text-sm mb-6 leading-relaxed">
+                                Advanced protective and decorative coatings designed for commercial applications, heavy machinery, and resilient architectural finishes.
+                            </p>
+                            <button onclick="navigateTo('sub-lihawu')" class="bg-slate-900 hover:bg-slate-800 text-white font-medium text-sm px-5 py-2.5 rounded-lg inline-flex items-center smooth-transition">
+                                View Full Portal
+                                <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Subsidiary Tile: Dipalesa Plant Co. -->
+                    <div class="bg-white border border-slate-200 rounded-2xl overflow-hidden hover:shadow-xl transition duration-300">
+                        <div class="p-8">
+                            <span class="inline-block px-3 py-1 rounded-full text-xs font-semibold bg-emerald-50 text-emerald-700 mb-4">🌱 Horticulture</span>
+                            <h4 class="text-2xl font-bold text-slate-900 mb-2">Dipalesa Plant Co.</h4>
+                            <p class="text-slate-600 text-sm mb-6 leading-relaxed">
+                                Curating natural interior and exterior flora systems. Wholesale provider of nursery goods and corporate/commercial landscaping development.
+                            </p>
+                            <button onclick="navigateTo('sub-dipalesa')" class="bg-emerald-700 hover:bg-emerald-800 text-white font-medium text-sm px-5 py-2.5 rounded-lg inline-flex items-center smooth-transition">
+                                View Full Portal
+                                <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Subsidiary Tile: Ndalo Home and Personal Care -->
+                    <div class="bg-white border border-slate-200 rounded-2xl overflow-hidden hover:shadow-xl transition duration-300">
+                        <div class="p-8">
+                            <span class="inline-block px-3 py-1 rounded-full text-xs font-semibold bg-blue-50 text-blue-700 mb-4">🧴 FMCG / Wellness</span>
+                            <h4 class="text-2xl font-bold text-slate-900 mb-2">Ndalo Home and Personal Care</h4>
+                            <p class="text-slate-600 text-sm mb-6 leading-relaxed">
+                                Chemical-conscious solutions engineered to provide premium personal hygiene, skin treatment, and clean, healthy home environments.
+                            </p>
+                            <button onclick="navigateTo('sub-ndalo')" class="bg-blue-600 hover:bg-blue-700 text-white font-medium text-sm px-5 py-2.5 rounded-lg inline-flex items-center smooth-transition">
+                                View Full Portal
+                                <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Subsidiary Tile: Partners In Logistics -->
+                    <div class="bg-white border border-slate-200 rounded-2xl overflow-hidden hover:shadow-xl transition duration-300">
+                        <div class="p-8">
+                            <span class="inline-block px-3 py-1 rounded-full text-xs font-semibold bg-amber-50 text-amber-700 mb-4">🚛 Supply Chain</span>
+                            <h4 class="text-2xl font-bold text-slate-900 mb-2">Partners In Logistics</h4>
+                            <p class="text-slate-600 text-sm mb-6 leading-relaxed">
+                                Comprehensive end-to-end solutions combining nationwide freight routes, state-of-the-art storage facilities, and optimal flow dynamics.
+                            </p>
+                            <button onclick="navigateTo('sub-partners')" class="bg-amber-600 hover:bg-amber-700 text-white font-medium text-sm px-5 py-2.5 rounded-lg inline-flex items-center smooth-transition">
+                                View Full Portal
+                                <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- ================= PAGE: SUSTAINABILITY ================= -->
+        <div id="page-sustainability" class="view-content hidden py-16 sm:py-24">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <!-- Header -->
+                <div class="max-w-3xl mx-auto text-center mb-16">
+                    <h2 class="text-xs font-extrabold uppercase tracking-widest text-emerald-600 mb-2">Holding Group Policy</h2>
+                    <h3 class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">Governance & Sustainability</h3>
+                    <p class="mt-4 text-lg text-slate-600 leading-relaxed">
+                        As stewards of the future (Bokamoso), we actively manage our environmental, social, and economic impact. We align all subsidiaries with rigorous ESG metrics.
+                    </p>
+                </div>
+
+                <!-- Three pillars of sustainability -->
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 mb-16">
+                    <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-100">
+                        <div class="w-12 h-12 bg-emerald-50 text-emerald-700 rounded-xl flex items-center justify-center mb-6">
+                            <span class="text-2xl">🌱</span>
+                        </div>
+                        <h4 class="text-xl font-bold text-slate-900 mb-3">Environmental Stewardship</h4>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                            We design operations to reduce waste and carbon footprint. Across our segments:
+                        </p>
+                        <ul class="text-xs text-slate-500 space-y-2 list-disc pl-4">
+                            <li><strong>Ndalo:</strong> Focuses on certified non-toxic biodegradable elements.</li>
+                            <li><strong>Partners In Logistics:</strong> Optimizes routes to conserve fleet emissions.</li>
+                            <li><strong>Dipalesa:</strong> Leads regional greening initiatives to restore urban biodiversity.</li>
+                        </ul>
+                    </div>
+
+                    <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-100">
+                        <div class="w-12 h-12 bg-blue-50 text-blue-700 rounded-xl flex items-center justify-center mb-6">
+                            <span class="text-2xl">👥</span>
+                        </div>
+                        <h4 class="text-xl font-bold text-slate-900 mb-3">Social Empowerment</h4>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                            Socio-economic growth begins with intentional inclusion and fair labor opportunities.
+                        </p>
+                        <ul class="text-xs text-slate-500 space-y-2 list-disc pl-4">
+                            <li>Local hiring and vocational coaching in specialty services (e.g. Coatings application).</li>
+                            <li>Community clean-up and botanical beautification programs with Dipalesa.</li>
+                            <li>High safety guidelines for manufacturing, storage, and road transportation workers.</li>
+                        </ul>
+                    </div>
+
+                    <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-100">
+                        <div class="w-12 h-12 bg-purple-50 text-purple-700 rounded-xl flex items-center justify-center mb-6">
+                            <span class="text-2xl">⚖️</span>
+                        </div>
+                        <h4 class="text-xl font-bold text-slate-900 mb-3">Responsible Governance</h4>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                            Accountability is the anchor of Leano La Bokamoso Group.
+                        </p>
+                        <ul class="text-xs text-slate-500 space-y-2 list-disc pl-4">
+                            <li>Strict compliance with regional chemical handling laws.</li>
+                            <li>A centralized internal board that inspects production and ensures financial transparency.</li>
+                            <li>Clean ethical guidelines in sourcing materials for FMCG lines and coating compounds.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Green Highlight Section -->
+                <div class="bg-gradient-to-br from-emerald-800 to-corporate-900 text-white p-8 sm:p-12 rounded-3xl shadow-lg flex flex-col md:flex-row items-center justify-between">
+                    <div class="mb-6 md:mb-0 md:mr-8 max-w-2xl">
+                        <h4 class="text-2xl font-bold mb-3">Our Corporate Commitment</h4>
+                        <p class="text-emerald-100 text-sm leading-relaxed">
+                            We hold ourselves to a strict target of reducing systemic carbon footprints and improving local ecological balances. We implement water conservation frameworks within Dipalesa, use raw eco-formulations inside Ndalo, and use low-volatile organic compound (VOC) mixtures within Lihawu Coatings.
+                        </p>
+                    </div>
+                    <button onclick="navigateTo('contact')" class="bg-white text-emerald-900 hover:bg-emerald-50 px-6 py-3 rounded-xl font-bold text-sm smooth-transition shrink-0">
+                        Read Our ESG Guidelines
+                    </button>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- ================= PAGE: CONTACT ================= -->
+        <div id="page-contact" class="view-content hidden py-16 sm:py-24">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <!-- Header -->
+                <div class="max-w-3xl mx-auto text-center mb-16">
+                    <h2 class="text-xs font-extrabold uppercase tracking-widest text-emerald-600 mb-2">Centralized Portal</h2>
+                    <h3 class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">Get in Touch</h3>
+                    <p class="mt-4 text-slate-600">
+                        Submit an inquiry using our smart routing form. Your message will be automatically directed to the correct subsidiary or group executive office for a prompt, detailed response.
+                    </p>
+                </div>
+
+                <!-- Form Layout -->
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-12">
+                    <!-- Info Box -->
+                    <div class="space-y-8">
+                        <div>
+                            <h4 class="text-lg font-bold text-slate-900 mb-4">Leano La Bokamoso Executive Offices</h4>
+                            <p class="text-sm text-slate-600 mb-2">Sandton Corporate Center</p>
+                            <p class="text-sm text-slate-600 mb-2">Johannesburg, South Africa</p>
+                            <p class="text-sm text-emerald-600 font-semibold">info@leanobokamoso.co.za</p>
+                        </div>
+                        <div class="border-t border-slate-200 pt-6">
+                            <h5 class="font-bold text-slate-800 text-sm mb-3">Direct Subsidiary Support Lines:</h5>
+                            <ul class="text-xs text-slate-500 space-y-2">
+                                <li><strong>🛡️ Lihawu Coatings:</strong> lihawu@leanobokamoso.co.za</li>
+                                <li><strong>🌱 Dipalesa Plant Co:</strong> dipalesa@leanobokamoso.co.za</li>
+                                <li><strong>🧴 Ndalo Care:</strong> ndalo@leanobokamoso.co.za</li>
+                                <li><strong>🚛 Partners In Logistics:</strong> partners@leanobokamoso.co.za</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Interactive Form Card -->
+                    <div class="lg:col-span-2 bg-white rounded-3xl p-8 shadow-sm border border-slate-100">
+                        <!-- Message Container -->
+                        <div id="contact-success-msg" class="hidden mb-6 p-4 bg-emerald-50 text-emerald-800 rounded-xl border border-emerald-200 text-sm flex items-center">
+                            <svg class="w-5 h-5 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                            <span>Thank you! Your message has been successfully routed and sent to the selected division.</span>
+                        </div>
+
+                        <form id="group-contact-form" onsubmit="handleContactSubmit(event)" class="space-y-6">
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                                <div>
+                                    <label class="block text-xs font-semibold uppercase tracking-wider text-slate-500 mb-2">First Name</label>
+                                    <input type="text" required class="w-full bg-slate-50 border border-slate-200 focus:border-emerald-500 focus:bg-white rounded-lg p-3 text-sm outline-none smooth-transition" placeholder="Enter first name">
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-semibold uppercase tracking-wider text-slate-500 mb-2">Last Name</label>
+                                    <input type="text" required class="w-full bg-slate-50 border border-slate-200 focus:border-emerald-500 focus:bg-white rounded-lg p-3 text-sm outline-none smooth-transition" placeholder="Enter last name">
+                                </div>
+                            </div>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                                <div>
+                                    <label class="block text-xs font-semibold uppercase tracking-wider text-slate-500 mb-2">Work Email</label>
+                                    <input type="email" required class="w-full bg-slate-50 border border-slate-200 focus:border-emerald-500 focus:bg-white rounded-lg p-3 text-sm outline-none smooth-transition" placeholder="name@company.com">
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-semibold uppercase tracking-wider text-slate-500 mb-2">Inquiry Destination</label>
+                                    <select id="contact-routing" class="w-full bg-slate-50 border border-slate-200 focus:border-emerald-500 focus:bg-white rounded-lg p-3 text-sm outline-none smooth-transition">
+                                        <option value="group">Leano La Bokamoso Group (HQ Offices)</option>
+                                        <option value="lihawu">Lihawu Coatings (Industrial/Architectural)</option>
+                                        <option value="dipalesa">Dipalesa Plant Co. (Commercial Greening)</option>
+                                        <option value="ndalo">Ndalo Home and Personal Care (FMCG/Wellness)</option>
+                                        <option value="partners">Partners In Logistics (Supply Chain/Transportation)</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div>
+                                <label class="block text-xs font-semibold uppercase tracking-wider text-slate-500 mb-2">Subject</label>
+                                <input type="text" required class="w-full bg-slate-50 border border-slate-200 focus:border-emerald-500 focus:bg-white rounded-lg p-3 text-sm outline-none smooth-transition" placeholder="Brief statement of purpose">
+                            </div>
+
+                            <div>
+                                <label class="block text-xs font-semibold uppercase tracking-wider text-slate-500 mb-2">Message</label>
+                                <textarea rows="4" required class="w-full bg-slate-50 border border-slate-200 focus:border-emerald-500 focus:bg-white rounded-lg p-3 text-sm outline-none smooth-transition" placeholder="Describe your inquiry in detail..."></textarea>
+                            </div>
+
+                            <button type="submit" class="w-full bg-slate-900 hover:bg-slate-800 text-white font-bold p-4 rounded-lg shadow-md smooth-transition">
+                                Send Encrypted Message
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- ================= SUBSIDIARY PORTAL: LIHAWU COATINGS ================= -->
+        <div id="page-sub-lihawu" class="view-content hidden">
+            <!-- Portal Hero -->
+            <section class="bg-gradient-to-r from-lihawu-secondary to-lihawu-primary text-white py-20 px-4 sm:px-6 lg:px-8">
+                <div class="max-w-7xl mx-auto">
+                    <span class="inline-block bg-white/10 px-3 py-1 rounded-full text-xs font-semibold tracking-wider text-slate-200 mb-4 uppercase">🛡️ Portfolio Enterprise</span>
+                    <h1 class="text-4xl sm:text-5xl font-extrabold tracking-tight mb-4">Lihawu Coatings</h1>
+                    <p class="text-lg text-slate-200 max-w-3xl mb-0 leading-relaxed">
+                        Precision engineering for surface resilience. We offer industrial, architectural, and commercial-grade coatings that withstand the element of time.
+                    </p>
+                </div>
+            </section>
+
+            <!-- Main Sections -->
+            <section class="py-16 bg-white">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <!-- Cards -->
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-16">
+                        <div class="border border-slate-100 bg-slate-50 p-6 rounded-2xl">
+                            <h4 class="font-bold text-slate-950 mb-2">Industrial Solutions</h4>
+                            <p class="text-xs text-slate-500 leading-relaxed">Heavy machinery, structural metal primers, and durable pipeline protective compounds.</p>
+                        </div>
+                        <div class="border border-slate-100 bg-slate-50 p-6 rounded-2xl">
+                            <h4 class="font-bold text-slate-950 mb-2">Architectural Finishes</h4>
+                            <p class="text-xs text-slate-500 leading-relaxed">Elegant exterior finishes, specialized damp-resistant compounds, and interior texturing.</p>
+                        </div>
+                        <div class="border border-slate-100 bg-slate-50 p-6 rounded-2xl">
+                            <h4 class="font-bold text-slate-950 mb-2">Quality Assurance</h4>
+                            <p class="text-xs text-slate-500 leading-relaxed">Rigorous laboratory trials examining chemical exposure, thermal range, and climate tolerance.</p>
+                        </div>
+                        <div class="border border-slate-100 bg-slate-50 p-6 rounded-2xl">
+                            <h4 class="font-bold text-slate-950 mb-2">Project Portfolio</h4>
+                            <p class="text-xs text-slate-500 leading-relaxed">Extensive track-record shielding warehouses, infrastructural spans, and office buildings.</p>
+                        </div>
+                    </div>
+
+                    <!-- Highlight Column -->
+                    <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                        <div>
+                            <h3 class="text-3xl font-bold text-slate-950 mb-6 tracking-tight">The Shield of Architecture</h3>
+                            <p class="text-sm text-slate-600 leading-relaxed mb-4">
+                                Lihawu Coatings specializes in formulated barrier shields designed for extreme environments. Our solutions combat rust, corrosion, thermal expansion, and abrasive friction.
+                            </p>
+                            <p class="text-sm text-slate-600 leading-relaxed mb-6">
+                                From large-scale industrial warehouses to commercial shopping hubs, we provide developers, master builders, and painting professionals with materials that guarantee lower maintenance cycles.
+                            </p>
+                            <button onclick="setRoutingAndNavigate('lihawu')" class="bg-slate-950 hover:bg-slate-800 text-white font-semibold text-sm px-6 py-3 rounded-xl smooth-transition">
+                                Request Coatings Quotation
+                            </button>
+                        </div>
+                        <div class="bg-slate-900 text-white p-8 rounded-3xl">
+                            <h4 class="text-xl font-bold mb-4 border-b border-white/10 pb-4">Specialized Tech Specs</h4>
+                            <div class="space-y-4">
+                                <div>
+                                    <span class="block text-xs text-slate-400">Volatile Organic Compound Content (VOC)</span>
+                                    <span class="font-semibold text-sm">Ultra-Low Emission Certified (LEED Compliant)</span>
+                                </div>
+                                <div>
+                                    <span class="block text-xs text-slate-400">Chemical Corrosion Resistance</span>
+                                    <span class="font-semibold text-sm">Resistant to high salinity, mild acids, & hydrocarbon oils</span>
+                                </div>
+                                <div>
+                                    <span class="block text-xs text-slate-400">Standard Thermal Limit</span>
+                                    <span class="font-semibold text-sm">Tested up to 340°C Continuous Heat Exposure</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+
+        <!-- ================= SUBSIDIARY PORTAL: DIPALESA PLANT CO ================= -->
+        <div id="page-sub-dipalesa" class="view-content hidden">
+            <!-- Portal Hero -->
+            <section class="bg-gradient-to-r from-dipalesa-secondary to-dipalesa-primary text-white py-20 px-4 sm:px-6 lg:px-8">
+                <div class="max-w-7xl mx-auto">
+                    <span class="inline-block bg-white/10 px-3 py-1 rounded-full text-xs font-semibold tracking-wider text-slate-200 mb-4 uppercase">🌱 Portfolio Enterprise</span>
+                    <h1 class="text-4xl sm:text-5xl font-extrabold tracking-tight mb-4">Dipalesa Plant Co.</h1>
+                    <p class="text-lg text-emerald-100 max-w-3xl mb-0 leading-relaxed">
+                        Nurturing resilient botany and professional green spaces. We specialize in interior design foliage, large-scale outdoor landscape layouts, and regional wholesale nursery logistics.
+                    </p>
+                </div>
+            </section>
+
+            <!-- Main Sections -->
+            <section class="py-16 bg-white">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <!-- Variant Options Grid -->
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-16">
+                        <!-- Box 1 -->
+                        <div class="bg-emerald-50/40 border border-emerald-100 p-8 rounded-2xl">
+                            <h3 class="text-2xl font-bold text-emerald-900 mb-4">Indoor Variants & Foliage</h3>
+                            <p class="text-sm text-slate-600 mb-6 leading-relaxed">
+                                Beautifully curated tropical foliage, air-filtering interior potted flora, and low-light thriving structural plants designed specifically to lower stress and elevate indoor aesthetics.
+                            </p>
+                            <ul class="text-xs text-slate-500 space-y-2 list-disc pl-4 mb-6">
+                                <li>Custom Corporate Greening Layouts</li>
+                                <li>Eco-friendly Bio-Wall Integrations</li>
+                                <li>Maintenance packages with skilled botanists</li>
+                            </ul>
+                        </div>
+                        <!-- Box 2 -->
+                        <div class="bg-emerald-50/40 border border-emerald-100 p-8 rounded-2xl">
+                            <h3 class="text-2xl font-bold text-emerald-900 mb-4">Outdoor & Landscaping Flora</h3>
+                            <p class="text-sm text-slate-600 mb-6 leading-relaxed">
+                                Robust exterior landscape plants, hardy decorative hedge systems, architectural accent shrubs, and large native trees geared to handle complex soils and dry climate ranges.
+                            </p>
+                            <ul class="text-xs text-slate-500 space-y-2 list-disc pl-4 mb-6">
+                                <li>Commercial developments & master layouts</li>
+                                <li>Native species with high drought-tolerance limits</li>
+                                <li>Industrial scale nursery volume supplies</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Strategic Greening Callout -->
+                    <div class="border border-slate-100 rounded-3xl p-8 sm:p-12 flex flex-col lg:flex-row items-center justify-between">
+                        <div class="max-w-3xl mb-6 lg:mb-0">
+                            <h4 class="text-2xl font-bold text-slate-900 mb-3">Commercial Nursery Collaborations</h4>
+                            <p class="text-sm text-slate-600 leading-relaxed">
+                                Dipalesa Plant Co. has facilitated beautiful, breathing environments for commercial office complexes, residential parks, and structural developments across the region. Contact our project consultants today to schedule a landscape architecture assessment.
+                            </p>
+                        </div>
+                        <button onclick="setRoutingAndNavigate('dipalesa')" class="bg-emerald-700 hover:bg-emerald-800 text-white font-semibold text-sm px-6 py-3 rounded-xl smooth-transition shrink-0">
+                            Schedule Horticultural Assessment
+                        </button>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+
+        <!-- ================= SUBSIDIARY PORTAL: NDALO CARE ================= -->
+        <div id="page-sub-ndalo" class="view-content hidden">
+            <!-- Portal Hero -->
+            <section class="bg-gradient-to-r from-ndalo-secondary to-ndalo-primary text-white py-20 px-4 sm:px-6 lg:px-8">
+                <div class="max-w-7xl mx-auto">
+                    <span class="inline-block bg-white/10 px-3 py-1 rounded-full text-xs font-semibold tracking-wider text-slate-200 mb-4 uppercase">🧴 Portfolio Enterprise</span>
+                    <h1 class="text-4xl sm:text-5xl font-extrabold tracking-tight mb-4">Ndalo Home and Personal Care</h1>
+                    <p class="text-lg text-blue-100 max-w-3xl mb-0 leading-relaxed">
+                        Pure, intentional products designed to safeguard well-being and elevate clean living. We construct eco-conscious personal lines and powerful domestic hygiene products.
+                    </p>
+                </div>
+            </section>
+
+            <!-- Main Sections -->
+            <section class="py-16 bg-white">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <!-- Grid -->
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-16">
+                        <div class="bg-slate-50 border border-slate-100 p-8 rounded-2xl text-center">
+                            <span class="text-4xl block mb-4">🧴</span>
+                            <h4 class="font-bold text-slate-900 text-lg mb-2">Personal Care Products</h4>
+                            <p class="text-xs text-slate-500 leading-relaxed">Gentle body soaps, nourishing skincare formulations, moisturizing lotions, and hair hygiene solutions curated with pure, natural base products.</p>
+                        </div>
+                        <div class="bg-slate-50 border border-slate-100 p-8 rounded-2xl text-center">
+                            <span class="text-4xl block mb-4">🧽</span>
+                            <h4 class="font-bold text-slate-900 text-lg mb-2">Eco-Friendly Home Hygiene</h4>
+                            <p class="text-xs text-slate-500 leading-relaxed">Strong cleaning solutions, laundry liquids, and sanitizers developed to break down grime without leaving hazardous residues or harsh fumes.</p>
+                        </div>
+                        <div class="bg-slate-50 border border-slate-100 p-8 rounded-2xl text-center">
+                            <span class="text-4xl block mb-4">🛡️</span>
+                            <h4 class="font-bold text-slate-900 text-lg mb-2">B2B Wholesale Supply</h4>
+                            <p class="text-xs text-slate-500 leading-relaxed">Custom manufacturing configurations, bulk retail delivery lines, and personalized hotel/commercial hospitality wellness packages.</p>
+                        </div>
+                    </div>
+
+                    <!-- Highlight Column -->
+                    <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                        <div class="bg-blue-50/50 p-8 rounded-3xl border border-blue-100">
+                            <h3 class="text-2xl font-bold text-blue-900 mb-4">Our Formulation Ethics</h3>
+                            <p class="text-sm text-slate-600 leading-relaxed mb-4">
+                                Ndalo is founded on the pursuit of "Pure Care." We carefully review our global supply chains to verify that all ingredients are sourced sustainably.
+                            </p>
+                            <ul class="text-xs text-slate-500 space-y-2 list-disc pl-4 mb-4">
+                                <li>Paraben and Sulfate-Free body formulations</li>
+                                <li>Biodegradable active cleaning compounds</li>
+                                <li>No heavy industrial solvents or toxic chlorine compounds</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h3 class="text-3xl font-bold text-slate-950 mb-6 tracking-tight font-sans">Sourcing & Commercial Partnerships</h3>
+                            <p class="text-sm text-slate-600 leading-relaxed mb-4">
+                                We cater to major retailers, B2B procurement partners, hospitality leaders, and regional distributors looking to supply modern eco-sensitive choices to consumers.
+                            </p>
+                            <p class="text-sm text-slate-600 leading-relaxed mb-6">
+                                Connect with our dynamic wholesale coordination division today for bulk custom pricing or private label packaging assessments.
+                            </p>
+                            <button onclick="setRoutingAndNavigate('ndalo')" class="bg-blue-600 hover:bg-blue-700 text-white font-semibold text-sm px-6 py-3 rounded-xl smooth-transition">
+                                Enquire for Distribution
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+
+        <!-- ================= SUBSIDIARY PORTAL: PARTNERS IN LOGISTICS ================= -->
+        <div id="page-sub-partners" class="view-content hidden">
+            <!-- Portal Hero -->
+            <section class="bg-gradient-to-r from-partners-secondary to-partners-primary text-white py-20 px-4 sm:px-6 lg:px-8">
+                <div class="max-w-7xl mx-auto">
+                    <span class="inline-block bg-white/10 px-3 py-1 rounded-full text-xs font-semibold tracking-wider text-slate-200 mb-4 uppercase">🚛 Portfolio Enterprise</span>
+                    <h1 class="text-4xl sm:text-5xl font-extrabold tracking-tight mb-4">Partners In Logistics</h1>
+                    <p class="text-lg text-amber-100 max-w-3xl mb-0 leading-relaxed">
+                        Flawless, structured freight and precision supply chain pathways. We connect business processes with state-of-the-art warehouses, dynamic tracking, and optimized transport routes.
+                    </p>
+                </div>
+            </section>
+
+            <!-- Main Sections -->
+            <section class="py-16 bg-white">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <!-- Detail Pillars -->
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-16">
+                        <div class="border border-slate-100 bg-slate-50 p-6 rounded-2xl">
+                            <div class="text-amber-600 font-bold text-xl mb-2">01</div>
+                            <h4 class="font-bold text-slate-950 mb-1">Freight & Road Transit</h4>
+                            <p class="text-xs text-slate-500 leading-relaxed">Versatile nationwide fleets equipped for bulk, express, and customized industrial freight deliveries.</p>
+                        </div>
+                        <div class="border border-slate-100 bg-slate-50 p-6 rounded-2xl">
+                            <div class="text-amber-600 font-bold text-xl mb-2">02</div>
+                            <h4 class="font-bold text-slate-950 mb-1">Warehousing & Storage</h4>
+                            <p class="text-xs text-slate-500 leading-relaxed">Secured, highly monitored distribution hubs configured with dynamic loading layouts.</p>
+                        </div>
+                        <div class="border border-slate-100 bg-slate-50 p-6 rounded-2xl">
+                            <div class="text-amber-600 font-bold text-xl mb-2">03</div>
+                            <h4 class="font-bold text-slate-950 mb-1">Supply Chain Strategy</h4>
+                            <p class="text-xs text-slate-500 leading-relaxed">Detailed optimization mapping that improves transit times and reduces structural overhead costs.</p>
+                        </div>
+                        <div class="border border-slate-100 bg-slate-50 p-6 rounded-2xl">
+                            <div class="text-amber-600 font-bold text-xl mb-2">04</div>
+                            <h4 class="font-bold text-slate-950 mb-1">Smart Tracking System</h4>
+                            <p class="text-xs text-slate-500 leading-relaxed">Continuous cargo scanning and live satellite dashboard telemetry for secure transport pipelines.</p>
+                        </div>
+                    </div>
+
+                    <!-- Highlight Column -->
+                    <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                        <div>
+                            <h3 class="text-3xl font-bold text-slate-950 mb-6 tracking-tight">Move with Absolute Precision</h3>
+                            <p class="text-sm text-slate-600 leading-relaxed mb-4">
+                                Our cargo routes form the strategic arterial pipelines of local commerce. We transport building compounds, personal care inventory, botanical assets, and general commercial shipments with structured efficiency.
+                            </p>
+                            <p class="text-sm text-slate-600 leading-relaxed mb-6">
+                                Leveraging advanced fuel optimization software and regional fleet distribution hubs, we guarantee deliveries arrive safely and precisely on schedule.
+                            </p>
+                            <button onclick="setRoutingAndNavigate('partners')" class="bg-amber-600 hover:bg-amber-700 text-white font-semibold text-sm px-6 py-3 rounded-xl smooth-transition shadow-md shadow-amber-500/10">
+                                Arrange Fleet Dispatch Quote
+                            </button>
+                        </div>
+                        <div class="bg-slate-900 text-slate-100 p-8 rounded-3xl">
+                            <h4 class="text-lg font-bold mb-4 text-white border-b border-white/10 pb-4">Precision Fleet Capacity</h4>
+                            <div class="space-y-4 text-sm">
+                                <div class="flex justify-between py-1 border-b border-white/5">
+                                    <span class="text-slate-400">Total Route Span</span>
+                                    <span class="font-medium">Sub-Saharan / National</span>
+                                </div>
+                                <div class="flex justify-between py-1 border-b border-white/5">
+                                    <span class="text-slate-400">Average Transit On-Time Rate</span>
+                                    <span class="font-medium text-emerald-400">99.4%</span>
+                                </div>
+                                <div class="flex justify-between py-1">
+                                    <span class="text-slate-400">Specialized Fleet Options</span>
+                                    <span class="font-medium">Flatbeds, Tautliners, Reefers</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+    </main>
+
+    <!-- FLOATING MAIN SITE RETURN NAV -->
+    <div id="sticky-portal-helper" class="hidden fixed bottom-6 right-6 z-50">
+        <button onclick="navigateTo('home')" class="bg-gradient-to-r from-emerald-600 to-slate-800 text-white shadow-xl hover:shadow-2xl px-5 py-3 rounded-full flex items-center space-x-2 text-sm font-semibold hover:scale-105 transform smooth-transition">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M10 19l-7-7m0 0l7-7m-7 7h18"></path></svg>
+            <span>Return to Group Main Site</span>
+        </button>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="bg-corporate-900 text-white pt-16 pb-12 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+                <!-- Group Identity Column -->
+                <div class="md:col-span-2 space-y-4">
+                    <div class="flex items-center">
+                        <div class="bg-gradient-to-tr from-emerald-500 to-blue-600 p-2 rounded-lg mr-3">
+                            <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"></path>
+                            </svg>
+                        </div>
+                        <span class="text-md font-bold tracking-wider uppercase">Leano La Bokamoso Group</span>
+                    </div>
+                    <p class="text-sm text-slate-400 max-w-sm leading-relaxed">
+                        Translating to "The Plan for the Future", Leano La Bokamoso Group orchestrates an integrated portfolio across infrastructure protection, commercial greening, clean consumer care, and precision supply chains.
+                    </p>
+                </div>
+
+                <!-- Subsidiary Links -->
+                <div>
+                    <h5 class="text-xs font-extrabold uppercase tracking-widest text-emerald-400 mb-4">Enterprise Portals</h5>
+                    <ul class="space-y-2 text-sm text-slate-400">
+                        <li><button onclick="navigateTo('sub-lihawu')" class="hover:text-white smooth-transition">🛡️ Lihawu Coatings</button></li>
+                        <li><button onclick="navigateTo('sub-dipalesa')" class="hover:text-white smooth-transition">🌱 Dipalesa Plant Co.</button></li>
+                        <li><button onclick="navigateTo('sub-ndalo')" class="hover:text-white smooth-transition">🧴 Ndalo Care</button></li>
+                        <li><button onclick="navigateTo('sub-partners')" class="hover:text-white smooth-transition">🚛 Partners In Logistics</button></li>
+                    </ul>
+                </div>
+
+                <!-- Shared Navigation Links -->
+                <div>
+                    <h5 class="text-xs font-extrabold uppercase tracking-widest text-emerald-400 mb-4">Corporate Links</h5>
+                    <ul class="space-y-2 text-sm text-slate-400">
+                        <li><button onclick="navigateTo('about')" class="hover:text-white smooth-transition">About the Group</button></li>
+                        <li><button onclick="navigateTo('sustainability')" class="hover:text-white smooth-transition">Governance & ESG</button></li>
+                        <li><button onclick="navigateTo('contact')" class="hover:text-white smooth-transition">Centralized Contact Portal</button></li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Footer Bottom -->
+            <div class="border-t border-slate-800 pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-500">
+                <span>&copy; 2026 Leano La Bokamoso Group (Pty) Ltd. All Rights Reserved.</span>
+                <span class="mt-4 sm:mt-0">The Plan for the Future</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- INTERACTIVE NAVIGATION AND FORM HANDLING SYSTEM -->
+    <script>
+        let currentView = 'home';
+
+        // Single Page Router
+        function navigateTo(targetPage) {
+            const views = document.querySelectorAll('.view-content');
+            views.forEach(view => view.classList.add('hidden'));
+
+            const activeView = document.getElementById('page-' + targetPage);
+            if (activeView) {
+                activeView.classList.remove('hidden');
+            }
+
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+            updateNavStyling(targetPage);
+
+            const stickyHelper = document.getElementById('sticky-portal-helper');
+            if (targetPage.startsWith('sub-')) {
+                stickyHelper.classList.remove('hidden');
+            } else {
+                stickyHelper.classList.add('hidden');
+            }
+
+            currentView = targetPage;
+        }
+
+        // Active Link Highlighter
+        function updateNavStyling(activeId) {
+            const navLinks = document.querySelectorAll('.nav-link');
+            navLinks.forEach(link => {
+                link.classList.remove('text-emerald-400', 'bg-gray-800');
+                link.classList.add('text-white');
+            });
+
+            const activeLink = document.getElementById('nav-' + activeId);
+            if (activeLink) {
+                activeLink.classList.remove('text-white');
+                activeLink.classList.add('text-emerald-400', 'bg-gray-800/40');
+            }
+        }
+
+        // Centralized form router
+        function setRoutingAndNavigate(subsidiaryValue) {
+            const selectEl = document.getElementById('contact-routing');
+            if (selectEl) {
+                selectEl.value = subsidiaryValue;
+            }
+            navigateTo('contact');
+        }
+
+        // Mobile responsive sidebar toggle
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobile-menu');
+            const iconClosed = document.getElementById('menu-icon-closed');
+            const iconOpen = document.getElementById('menu-icon-open');
+
+            if (menu.classList.contains('hidden')) {
+                menu.classList.remove('hidden');
+                iconClosed.classList.add('hidden');
+                iconOpen.classList.remove('hidden');
+            } else {
+                menu.classList.add('hidden');
+                iconClosed.classList.remove('hidden');
+                iconOpen.classList.add('hidden');
+            }
+        }
+
+        // Submit actions and dynamic routing alerts
+        function handleContactSubmit(event) {
+            event.preventDefault();
+            
+            const selectEl = document.getElementById('contact-routing');
+            const selectedText = selectEl.options[selectEl.selectedIndex].text;
+
+            const successMsg = document.getElementById('contact-success-msg');
+            successMsg.querySelector('span').innerText = `Your request has been successfully routed directly to: ${selectedText}. Our division specialists will respond to your corporate email within 24 business hours.`;
+            successMsg.classList.remove('hidden');
+
+            successMsg.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            document.getElementById('group-contact-form').reset();
+        }
+    </script>
+</body>
+</html>
